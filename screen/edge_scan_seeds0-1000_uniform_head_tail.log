@@ -1,0 +1,8 @@
+424 edge sequences
+seed 42 VLmax_c6_s12_p10|head pos 0-4 a=6.15941 b=1.73525 res=2.4e-06
+seed 42 VMmax_c2_s4_p10|tail pos 24-28 a=8.00000 b=5.00000 res=1.9e-06
+seed 42 VMmax_c10_s5_p10|tail pos 58-62 a=4.81537 b=3.51528 res=5.4e-06
+seed 42 VLmax_c6_s12_p10|head pos 0-4 a=6.15941 b=1.73525 res=2.4e-06
+seed 42 VMmax_c2_s4_p10|tail pos 24-28 a=8.00000 b=5.00000 res=1.9e-06
+seed 42 VMmax_c10_s5_p10|tail pos 58-62 a=4.81537 b=3.51528 res=5.4e-06
+done

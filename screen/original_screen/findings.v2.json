@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.7717--peerj.20909",
+  "run_id": "r_rng_0b7073d527ffcc97",
+  "paper_metadata": {
+    "authors": "Alessandro L. Colosio, Brecht D’hoe, Jan G. Bourgois, Jan Boone",
+    "journal": "PeerJ",
+    "year": 2026,
+    "doi": "10.7717/peerj.20909",
+    "journal_normalized": "PeerJ",
+    "authors_list": [
+      {
+        "given": "Alessandro L.",
+        "family": "Colosio",
+        "full": "Alessandro L. Colosio"
+      },
+      {
+        "given": "Brecht",
+        "family": "D’hoe",
+        "full": "Brecht D’hoe"
+      },
+      {
+        "given": "Jan G.",
+        "family": "Bourgois",
+        "full": "Jan G. Bourgois"
+      },
+      {
+        "given": "Jan",
+        "family": "Boone",
+        "full": "Jan Boone"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_peerj_14_20909_s004_vlmax_numpy_legacy_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "peerj-14-20909-s004.xlsx sheet VLmax, column '12.0': 70 values reproduce NumPy np.random.…",
+      "description": "peerj-14-20909-s004.xlsx sheet VLmax, column '12.0': 70 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(42) (largest residual 8.0e-07 of the value range; a chance match this close is expected about 10^-193 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "peerj-14-20909-s004.xlsx sheet VLmax, column '12.0', cells F3:F72",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "peerj-14-20909-s004.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:uniform",
+        "seed": 42,
+        "stream_position": 0,
+        "n_values": 70,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 641.4,
+        "log10_chance": -193.1,
+        "sheet": "VLmax",
+        "column": "12.0",
+        "cells": [
+          "F3:F72"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          6.80933,
+          7.80914,
+          7.4296,
+          7.19823,
+          6.43014,
+          6.4301,
+          6.2602,
+          7.66244,
+          7.20249,
+          7.38809,
+          6.19513,
+          7.84245,
+          7.60391,
+          6.52787,
+          6.47492,
+          6.47766,
+          6.68735,
+          7.06999,
+          6.90894,
+          6.66477
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          6.809331,
+          7.809138,
+          7.429603,
+          7.198232,
+          6.430141,
+          6.4301,
+          6.2602,
+          7.662443,
+          7.202495,
+          7.388093,
+          6.195129,
+          7.842447,
+          7.603907,
+          6.527872,
+          6.474922,
+          6.477663,
+          6.687346,
+          7.069994,
+          6.908943,
+          6.664765
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:uniform",
+            "seed": 42,
+            "offset": 0,
+            "n": 70,
+            "obs_start": 1,
+            "obs_end": 71,
+            "axis": "column",
+            "family": "12.0",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 8.018369953195065e-07,
+            "excess_bits": 641.3797655615322,
+            "log10_chance": -193.0745480459533,
+            "loc": null,
+            "scale": null,
+            "a": 6.159409903113023,
+            "b": 1.7352507613686403,
+            "max_abs_resid": 5.1849105444645716e-06,
+            "tolerance": 5.0000000050000005e-05,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 6.15941,
+              "b": 1.73525,
+              "decimals": 5,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 42: 1 matched block(s) ----\nimport numpy as np\nnp.random.seed(42)\n# stream position 0: sheet VLmax 12.0 axis column [family] obs[1:71] (source coordinate units; tier 1, n=70, max|resid|=5.18e-06)\nnp.random.uniform(6.15941, 7.89466, 70)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": true,
+          "python": "70 of 70 claimed values reproduced.",
+          "r": null,
+          "octave": "70 of 70 claimed values reproduced in MATLAB/Octave.",
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/peerj-14-20909-s004.xlsx",
+          "cells": [
+            "F3:F72"
+          ],
+          "label": "12.0",
+          "approximate": false,
+          "sheet": "VLmax"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'peerj-14-20909-s004.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/peerj-14-20909-s004.xlsx, sheet 'VLmax').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_30e5b2ea2b22e48b",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.7717--peerj.20909.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; peerj-14-20909-s004.xlsx: 2113 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T20:29:19+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Minimum load threshold in resistance training: insights into muscle metabolism, excitation, and fatigue across the repetition continuum"
+}

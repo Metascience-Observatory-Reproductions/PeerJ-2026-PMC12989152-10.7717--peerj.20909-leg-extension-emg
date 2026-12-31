@@ -1,7 +1,7 @@
 import csv, sys, numpy as np
-sys.path.insert(0,'/home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/AA_forensic_metascience/metascience-observatory-rng-detector')
+sys.path.insert(0,'<local path>')
 from rngdetect.generators import SPEC_BY_NAME, generate
-D='/home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.7717--peerj.20909/PeerJ-2026-PMC12989152-10.7717--peerj.20909-leg-extension-emg/'
+D='<repo>/'
 N='PeerJ-2026-PMC12989152-10.7717--peerj.20909-leg-extension-emg'
 FILES={'VLmax':f'{N}.csv','VMmax':f'{N}-VMmax.csv','RFmax':f'{N}-RFmax.csv','HHBmax':f'{N}-HHBmax.csv'}
 def load(sh,col):

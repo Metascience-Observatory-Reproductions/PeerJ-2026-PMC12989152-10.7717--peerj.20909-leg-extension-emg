@@ -1,8 +1,8 @@
 import csv, sys, numpy as np
 from math import lgamma, log
-sys.path.insert(0,'/home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/AA_forensic_metascience/metascience-observatory-rng-detector')
+sys.path.insert(0,'<local path>')
 from rngdetect.generators import SPEC_BY_NAME, generate
-D='/home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.7717--peerj.20909/PeerJ-2026-PMC12989152-10.7717--peerj.20909-leg-extension-emg/'
+D='<repo>/'
 N='PeerJ-2026-PMC12989152-10.7717--peerj.20909-leg-extension-emg'
 SEED=int(sys.argv[1]); L=int(sys.argv[2]); DEG=int(sys.argv[3]) if len(sys.argv)>3 else 3
 import os
